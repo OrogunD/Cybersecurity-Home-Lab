@@ -1,7 +1,7 @@
 # Cybersecurity-Home-Lab
 Personal cybersecurity lab for vulnerability assessment and penetration testing practice
 **Author:** Daniel Orogun  
-**Contact:** orogund10@gmail.com | [LinkedIn](https://linkedin.com/in/daniel-orogun-800798177)  
+**Contact:** orogund10@gmail.com | [LinkedIn](https://www.linkedin.com/in/daniel-orogun) | [Portfolio](https://orogun-daniel.vercel.app)  
 **Started:** December 2025
 
 
@@ -17,7 +17,7 @@ Personal cybersecurity lab for vulnerability assessment and penetration testing 
 ## Quick Summary
 
 **Hands-on cybersecurity lab demonstrating:**
-- ✅ Network reconnaissance (Nmap) - 23 vulnerable services identified
+- ✅ Network reconnaissance (Nmap) - 23 open ports identified, several running known-vulnerable services
 - ✅ System exploitation (Metasploit) - Root access gained via CVE-2011-2523
 - ✅ Web application testing (DVWA) - SQL injection, XSS, Command injection, File upload
 - ✅ Post-exploitation analysis - Password hash extraction, system enumeration
@@ -34,7 +34,7 @@ Personal cybersecurity lab for vulnerability assessment and penetration testing 
 - **Network Configuration:** Bridged Adapter (isolated network segment)
 - **Host System:** Windows
 
-- ### Virtual Machines
+### Virtual Machines
 1. **Metasploitable 2** (Vulnerable Target)
    - OS: Ubuntu Linux
    - IP: 192.168.1.217
@@ -71,7 +71,7 @@ nmap -sV 192.168.1.217
 - `-sV`: Service version detection
 - Target: 192.168.1.217 (Metasploitable 2)
 
-- ### Key Findings
+### Key Findings
 
 #### Critical Vulnerabilities Discovered
 
@@ -576,4 +576,4 @@ http://192.168.1.217/dvwa/hackable/uploads/backdoor.php?cmd=whoami
 
 ## Disclaimer
 
-Please, guys, this is a lab environment,  and I am using it for **educational and authorised security research purposes only**. All activities are conducted in an isolated virtual environment with no connection to production systems. Unauthorised access to computer systems is illegal.
+This lab is used for **educational and authorised security research purposes only**. All activities are conducted in an isolated virtual environment with no connection to production systems. Unauthorised access to computer systems is illegal.
